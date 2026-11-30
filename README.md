@@ -11,16 +11,67 @@
 
 ```javascript
 const paul = {
-  code: [Javascript, Typescript, HTML, CSS, Python, LLMs, Azure, React Native],
-  tools: [Docker, Kubernetes, Co-Pilot, Django, Flask, Pandas, Poetry, Pandas],
-  architecture: ["microservices", "event-driven", "design system pattern"],
-  currentCerts: {
-                        Tool: "Co-Pilot",
-                        Language: "React Native",
-                        Platform: "Azure"
-                      },
- challenge: "I am doing the #100DaysOfCode challenge focused on react, typescript and Python"
-}
+  role: "Software Engineer",
+  location: "Atlanta, GA",
+  previouslyAt: "McKinsey & Company",
+
+  languages: [
+    "Python", "JavaScript", "TypeScript",
+    "Java", "SQL", "HTML", "CSS"
+  ],
+
+  frameworks: {
+    frontend: ["React", "React Native", "Tailwind CSS"],
+    backend: ["Django", "Flask", "Spring Boot"]
+  },
+
+  aiEngineering: [
+    "LLM Integration",
+    "Prompt Engineering",
+    "AI Document Processing",
+    "Structured Data Extraction",
+    "Workflow Automation"
+  ],
+
+  cloudAndTools: [
+    "Azure", "Azure OpenAI", "Docker",
+    "Kubernetes", "Git", "GitHub Copilot",
+    "Pandas", "Poetry"
+  ],
+
+  architecture: [
+    "Microservices",
+    "REST APIs",
+    "Event-Driven Architecture",
+    "Design Systems"
+  ],
+
+  professionalExperience: [
+    "AI-powered document processing pipelines",
+    "PKI and certificate lifecycle automation",
+    "Backend development and data processing"
+  ],
+
+  recognition: ["AI Project Builder Badge"],
+
+  currentFocus: [
+    "Applied AI Engineering",
+    "Intelligent Automation",
+    "API Integrations",
+    "Cloud-Native Applications"
+  ],
+
+  challenge:
+    "Building practical, scalable AI-powered solutions " +
+    "that solve real-world business problems.",
+
+  openTo: [
+    "Software Engineering",
+    "AI Engineering",
+    "Backend Development",
+    "Full-Stack Development",
+    "Open Source Collaboration"
+  ]
 ```
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'd love to connect!</b> :)</em>
